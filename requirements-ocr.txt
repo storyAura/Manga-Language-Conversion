@@ -1,0 +1,12 @@
+# OCR 引擎（按需选装）
+
+# 日语漫画识别，效果最佳（依赖 PyTorch，约 2GB）
+manga-ocr>=0.1.11
+
+# 中/英/韩/日通用 OCR（约 500MB），需要时取消注释：
+# paddlepaddle>=2.6
+# paddleocr>=2.7
+
+# Tesseract 兜底方案：pip install pytesseract
+# 并安装系统程序 https://github.com/UB-Mannheim/tesseract/wiki
+# pytesseract>=0.3.10

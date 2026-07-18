@@ -1,0 +1,2 @@
+# Preserve the Windows launchers' GBK encoding and CRLF line endings.
+*.bat binary

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+tmp/
+导出/
+sample/_validation/
+debug_cover_out.png
+sample/*.zh.*
+sample/*.en.*
+sample/*.ko.*
+sample/*.ja.pdf
+sample/*.mlc.json

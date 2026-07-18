@@ -1,0 +1,6 @@
+# MLC 核心依赖（必装）
+pillow>=9.0
+numpy>=1.23
+requests>=2.28
+opencv-python-headless>=4.7
+pymupdf>=1.23
