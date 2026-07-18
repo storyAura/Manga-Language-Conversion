@@ -46,7 +46,7 @@ class LLMConfig:
     """LLM 辅助翻译的连接配置。密钥优先从环境变量读取，避免明文落盘。"""
 
     api_style: str = "auto"      # auto | openai | anthropic
-    base_url: str = ""           # OpenAI 兼容地址，如 https://api.deepseek.com/v1
+    base_url: str = ""           # OpenAI 兼容地址，如 https://api.deepseek.com
     model: str = ""
     api_key_env: str = "MLC_LLM_API_KEY"  # 存放密钥的环境变量名（推荐方式）
     api_key: str = ""            # 直接保存在本机配置里（仅自用机器）

@@ -18,16 +18,22 @@ from .base import TranslateError, Translator, chunk_texts
 
 log = get_logger(__name__)
 
-# 常用服务预设：GUI 下拉框和文档都用它
+# 常用服务预设：键名是 GUI 下拉框和文档共用的官方品牌名
 LLM_PRESETS: dict[str, dict[str, str]] = {
-    "deepseek": {"base_url": "https://api.deepseek.com/v1", "model": "deepseek-chat"},
-    "qwen": {
-        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-        "model": "qwen-plus",
+    "DeepSeek": {
+        "base_url": "https://api.deepseek.com",
+        "model": "deepseek-v4-flash",
     },
-    "moonshot": {"base_url": "https://api.moonshot.cn/v1", "model": "moonshot-v1-8k"},
-    "openai": {"base_url": "https://api.openai.com/v1", "model": "gpt-4o-mini"},
-    "anthropic": {"base_url": "https://api.anthropic.com", "model": "claude-opus-4-8"},
+    "Qwen": {
+        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "model": "qwen3.7-plus",
+    },
+    "Kimi": {"base_url": "https://api.moonshot.cn/v1", "model": "kimi-k3"},
+    "OpenAI": {"base_url": "https://api.openai.com/v1", "model": "gpt-4o-mini"},
+    "Anthropic Claude": {
+        "base_url": "https://api.anthropic.com",
+        "model": "claude-opus-4-8",
+    },
 }
 
 # 内容类型模式：不同类型的图片用不同的系统词，翻译腔调和取舍随之变化。

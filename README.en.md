@@ -118,18 +118,18 @@ recommended for serious work.
 ```bash
 set MLC_LLM_API_KEY=sk-xxxx     # Windows (PowerShell: $env:MLC_LLM_API_KEY="sk-xxxx")
 python -m mlc translate page.png -s ja -t zh --translator llm \
-    --llm-base-url https://api.deepseek.com/v1 --llm-model deepseek-chat
+    --llm-base-url https://api.deepseek.com --llm-model deepseek-v4-flash
 ```
 
-Built-in presets:
+Built-in presets (brand names and model IDs are official identifiers and must not be translated):
 
-| Preset | base_url | model |
+| Preset | `base_url` | `model` |
 |---|---|---|
-| deepseek | `https://api.deepseek.com/v1` | `deepseek-chat` |
-| qwen | `https://dashscope.aliyuncs.com/compatible-mode/v1` | `qwen-plus` |
-| moonshot | `https://api.moonshot.cn/v1` | `moonshot-v1-8k` |
-| openai | `https://api.openai.com/v1` | `gpt-4o-mini` |
-| anthropic | `https://api.anthropic.com` | `claude-opus-4-8` |
+| `DeepSeek` | `https://api.deepseek.com` | `deepseek-v4-flash` |
+| `Qwen` | `https://dashscope.aliyuncs.com/compatible-mode/v1` | `qwen3.7-plus` |
+| `Kimi` | `https://api.moonshot.cn/v1` | `kimi-k3` |
+| `OpenAI` | `https://api.openai.com/v1` | `gpt-4o-mini` |
+| `Anthropic Claude` | `https://api.anthropic.com` | `claude-opus-4-8` |
 
 Any other OpenAI-compatible service (local Ollama, gateways, …) works — just
 fill in its base_url / model.

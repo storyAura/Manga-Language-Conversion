@@ -24,7 +24,9 @@ def test_round_trip(tmp_path, monkeypatch):
         AppConfig(),
         target_lang="en",
         translator="llm",
-        llm=LLMConfig(base_url="https://api.deepseek.com/v1", model="deepseek-chat"),
+        llm=LLMConfig(
+            base_url="https://api.deepseek.com", model="deepseek-v4-flash"
+        ),
     )
     save_config(cfg)
     loaded = load_config()

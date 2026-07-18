@@ -115,18 +115,18 @@ python -m mlc langs
 ```bash
 set MLC_LLM_API_KEY=sk-xxxx     # Windows（PowerShell は $env:MLC_LLM_API_KEY="sk-xxxx"）
 python -m mlc translate page.png -s ja -t zh --translator llm \
-    --llm-base-url https://api.deepseek.com/v1 --llm-model deepseek-chat
+    --llm-base-url https://api.deepseek.com --llm-model deepseek-v4-flash
 ```
 
-内蔵プリセット：
+内蔵プリセット（ブランド名とモデル ID は公式表記のため翻訳しません）：
 
-| プリセット | base_url | model |
+| プリセット | `base_url` | `model` |
 |---|---|---|
-| deepseek | `https://api.deepseek.com/v1` | `deepseek-chat` |
-| qwen | `https://dashscope.aliyuncs.com/compatible-mode/v1` | `qwen-plus` |
-| moonshot | `https://api.moonshot.cn/v1` | `moonshot-v1-8k` |
-| openai | `https://api.openai.com/v1` | `gpt-4o-mini` |
-| anthropic | `https://api.anthropic.com` | `claude-opus-4-8` |
+| `DeepSeek` | `https://api.deepseek.com` | `deepseek-v4-flash` |
+| `Qwen` | `https://dashscope.aliyuncs.com/compatible-mode/v1` | `qwen3.7-plus` |
+| `Kimi` | `https://api.moonshot.cn/v1` | `kimi-k3` |
+| `OpenAI` | `https://api.openai.com/v1` | `gpt-4o-mini` |
+| `Anthropic Claude` | `https://api.anthropic.com` | `claude-opus-4-8` |
 
 その他の OpenAI 互換サービス（ローカル Ollama など）も base_url / model を
 入れるだけで使えます。
